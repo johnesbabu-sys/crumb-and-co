@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Crumb & Co. neighborhood bakery at 14 Elm Street. Open Tuesday through Sunday, 7am to 3pm.">
+    <title>Crumb & Co. | Neighborhood Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#hero" aria-label="Crumb & Co. home">
+          <span class="brand-mark" aria-hidden="true">C&C</span>
+          <span>Crumb &amp; Co.</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Open menu</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#bakes">This Week</a>
+          <a href="#hours">Hours</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Your neighborhood bakery</p>
+            <h1>Crumb &amp;<br>Co.</h1>
+            <p class="hero-text">Baked this morning, two doors down</p>
+            <a class="button" href="#bakes">See what's baking</a>
+          </div>
+          <div class="hero-art" role="img" aria-label="Fresh bread and pastries on a bakery table">
+            <div class="sun"></div>
+            <div class="bread loaf-one"></div>
+            <div class="bread loaf-two"></div>
+            <div class="pastry pastry-one"></div>
+            <div class="pastry pastry-two"></div>
+            <div class="table"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About Crumb &amp; Co.</p>
+            <h2>Made slowly, shared warmly.</h2>
+          </div>
+          <div class="about-copy">
+            <p>We are a small neighborhood bakery serving honest bakes made from simple ingredients. The ovens start early, the coffee is always nearby, and the counter is ready for familiar faces.</p>
+            <p>Drop in for your daily loaf, a flaky pastry, or one more reason to linger on Elm Street.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="bakes">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Fresh from the oven</p>
+              <h2>This week's bakes</h2>
+            </div>
+            <p>Available while they last</p>
+          </div>
+          <div class="bake-grid">
+            <article class="bake-card">
+              <div class="bake-number">01</div>
+              <div>
+                <h3>Cardamom Buns</h3>
+                <p>Soft, golden spirals scented with cardamom and finished with pearl sugar.</p>
+              </div>
+            </article>
+            <article class="bake-card">
+              <div class="bake-number">02</div>
+              <div>
+                <h3>Sourdough Loaf</h3>
+                <p>A slow-fermented everyday loaf with a deep crust and tender crumb.</p>
+              </div>
+            </article>
+            <article class="bake-card">
+              <div class="bake-number">03</div>
+              <div>
+                <h3>Lemon Tart</h3>
+                <p>Bright lemon filling in a crisp, buttery shell, baked for sharing.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="hours">
+        <div class="container hours-grid">
+          <div>
+            <p class="eyebrow">Come by</p>
+            <h2>Shop hours</h2>
+          </div>
+          <div class="hours-card">
+            <div class="hours-row"><span>Tuesday–Sunday</span><strong>7am–3pm</strong></div>
+            <div class="hours-row closed"><span>Monday</span><strong>Closed</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section location" id="location">
+        <div class="container location-grid">
+          <div class="location-card">
+            <p class="eyebrow">Find us</p>
+            <h2>On Elm Street</h2>
+            <address>14 Elm Street</address>
+            <a class="text-link" href="https://maps.google.com/?q=14+Elm+Street" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map-illustration" role="img" aria-label="Illustrated map showing Crumb & Co. at 14 Elm Street">
+            <div class="road road-main"></div>
+            <div class="road road-side"></div>
+            <span class="map-label bakery-label">Crumb &amp; Co.</span>
+            <span class="map-label elm-label">Elm St.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-inner">
+          <p class="eyebrow">Say hello</p>
+          <h2>Have a question or a craving?</h2>
+          <a class="contact-link" href="mailto:hello@crumbandco.example">hello@crumbandco.example</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>Crumb &amp; Co.</p>
+        <p>&copy; <span id="year"></span> · Baked with care</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
