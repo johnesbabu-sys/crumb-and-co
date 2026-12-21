@@ -67,32 +67,12 @@
           <div class="section-heading">
             <div>
               <p class="eyebrow">Fresh from the oven</p>
-              <h2>This week's bakes</h2>
+              <h2>This week's specials</h2>
             </div>
             <p>Available while they last</p>
           </div>
-          <div class="bake-grid">
-            <article class="bake-card">
-              <div class="bake-number">01</div>
-              <div>
-                <h3>Cardamom Buns</h3>
-                <p>Soft, golden spirals scented with cardamom and finished with pearl sugar.</p>
-              </div>
-            </article>
-            <article class="bake-card">
-              <div class="bake-number">02</div>
-              <div>
-                <h3>Sourdough Loaf</h3>
-                <p>A slow-fermented everyday loaf with a deep crust and tender crumb.</p>
-              </div>
-            </article>
-            <article class="bake-card">
-              <div class="bake-number">03</div>
-              <div>
-                <h3>Lemon Tart</h3>
-                <p>Bright lemon filling in a crisp, buttery shell, baked for sharing.</p>
-              </div>
-            </article>
+          <div class="bake-grid" id="specials-list" aria-live="polite" aria-busy="true">
+            <p class="specials-message">Loading this week's specials...</p>
           </div>
         </div>
       </section>
@@ -144,5 +124,19 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>const typebotInitScript = document.createElement("script");
+typebotInitScript.type = "module";
+typebotInitScript.innerHTML = `import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js'
+
+Typebot.initBubble({
+  typebot: "crumb-co-bakery-assistant-2fs1sb2",
+  theme: {
+    button: { backgroundColor: "#1D1D1D" },
+    chatWindow: { backgroundColor: "#F8F8F8" },
+  },
+});
+`;
+document.body.append(typebotInitScript); </script>
+
   </body>
 </html>

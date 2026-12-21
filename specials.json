@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Cardamom Buns",
+    "description": "Soft, golden spirals scented with cardamom and finished with pearl sugar.",
+    "soldOut": false
+  },
+  {
+    "name": "Sourdough Loaf",
+    "description": "A slow-fermented everyday loaf with a deep crust and tender crumb.",
+    "soldOut": false
+  },
+  {
+    "name": "Lemon Tart",
+    "description": "Bright lemon filling in a crisp, buttery shell, baked for sharing.",
+    "soldOut": false
+  }
+]
